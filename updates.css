@@ -1,0 +1,26 @@
+/* Additions for the featured AI project (Dec 2026). The original styles.css is unchanged. */
+
+/* VisaReady: its own brand colours (Bangladesh green, red sun), so the card matches the product */
+.project-art.visa{background:linear-gradient(130deg,#0a4433,#0e5a43 60%,#13704f)}
+.project-art.visa .art-top i{background:#e0393e}
+.art-icon.sun{position:relative;border-radius:50%;background:#e0393e;border-color:#ffffff40;box-shadow:0 0 0 6px #e0393e26}
+
+/* SlotBite */
+.project-art.slot{background:linear-gradient(130deg,#2a2f3a,#4b5568)}
+
+/* The featured project spans the full row; artwork beside the text on wide screens */
+.project-card.featured{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+.project-card.featured .project-art{min-height:100%;display:flex;flex-direction:column;justify-content:center;padding-bottom:40px}
+.project-card.featured .art-top{position:absolute;top:23px;left:25px;right:25px}
+.project-card.featured .art-bottom{position:absolute;left:25px;right:25px;bottom:28px}
+.project-card.featured .project-body{padding:30px}
+@media(max-width:900px){
+  .project-card.featured{display:block}
+  .project-card.featured .project-art{min-height:212px;display:block;padding:23px 25px 31px}
+  .project-card.featured .art-top,.project-card.featured .art-bottom{position:static}
+}
+
+/* "More projects": two short entries side by side */
+.archive-grid{grid-template-columns:1fr 1fr}
+.archive-grid p .text-link{margin-left:6px;white-space:nowrap}
+@media(max-width:760px){.archive-grid{grid-template-columns:1fr}}
